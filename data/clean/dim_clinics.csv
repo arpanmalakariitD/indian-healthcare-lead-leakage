@@ -1,0 +1,63 @@
+clinic_code,vertical,city,state,city_tier,branch_count,wa_account_type,sunday_open_flag,website_sla_promise_hrs,google_rating,google_review_count,review_tier,clinic_scale_segment
+CLINIC_01,Dental,Kolkata,West Bengal,Tier_1_Metro,,Personal,1,,4.9,1000,1000+,Enterprise_Chain_Hospital
+CLINIC_02,Dental,New Delhi,Delhi,Tier_1_Metro,1.0,WA_Business_App,0,,4.9,810,300-999,Established_Specialist_Clinic
+CLINIC_03,Dental,Kolkata,West Bengal,Tier_1_Metro,1.0,Personal,0,,4.8,2000,1000+,Established_Specialist_Clinic
+CLINIC_04,Dental,Kolkata,West Bengal,Tier_1_Metro,1.0,WA_Business_App,1,,4.9,2200,1000+,Established_Specialist_Clinic
+CLINIC_05,Dental,Kolkata,West Bengal,Tier_1_Metro,2.0,WA_Business_App,0,2.0,4.8,1300,1000+,Multi_Branch_Flagship
+CLINIC_06,Dental,Gurugram,Haryana,Tier_1_Metro,2.0,Meta_Cloud_API,0,,4.9,200,<300,Multi_Branch_Flagship
+CLINIC_07,Dental,New Delhi,Delhi,Tier_1_Metro,3.0,WA_Business_App,0,,5.0,21,<300,Multi_Branch_Flagship
+CLINIC_08,Dental,Gurugram,Haryana,Tier_1_Metro,2.0,Personal,1,,4.9,1000,1000+,Multi_Branch_Flagship
+CLINIC_09,Dental,Bengaluru,Karnataka,Tier_1_Metro,1.0,WA_Business_App,1,,4.8,1800,1000+,Established_Specialist_Clinic
+CLINIC_11,Dental,Berhampore,West Bengal,Tier_3,1.0,WA_Business_App,1,,4.9,589,300-999,Established_Specialist_Clinic
+CLINIC_12,Dental,Berhampore,West Bengal,Tier_3,1.0,Personal,1,,4.9,212,<300,Small_Local_Boutique
+CLINIC_13,Dental,Berhampore,West Bengal,Tier_3,1.0,WA_Business_App,1,,5.0,195,<300,Small_Local_Boutique
+CLINIC_14,Dental,Siliguri,West Bengal,Tier_2,1.0,Personal,0,,4.8,243,<300,Small_Local_Boutique
+CLINIC_15,Dental,Siliguri,West Bengal,Tier_2,2.0,WA_Business_App,1,,4.9,273,<300,Multi_Branch_Flagship
+CLINIC_16,Dental,Durgapur,West Bengal,Tier_2,2.0,Meta_Cloud_API,1,,4.9,911,300-999,Multi_Branch_Flagship
+CLINIC_17,Dental,Durgapur,West Bengal,Tier_2,1.0,Personal,1,,5.0,904,300-999,Established_Specialist_Clinic
+CLINIC_18,Dental,Asansol,West Bengal,Tier_2,1.0,WA_Business_App,0,,4.6,135,<300,Small_Local_Boutique
+CLINIC_19,Dental,Bhubaneswar,Odisha,Tier_2,2.0,WA_Business_App,1,,4.9,2800,1000+,Multi_Branch_Flagship
+CLINIC_20,Dental,Bhubaneswar,Odisha,Tier_2,1.0,WA_Business_App,1,,5.0,354,300-999,Established_Specialist_Clinic
+CLINIC_21,Dental,Patna,Bihar,Tier_2,1.0,Not_On_WA,1,,5.0,480,300-999,Established_Specialist_Clinic
+CLINIC_22,Dental,Patna,Bihar,Tier_2,1.0,WA_Business_App,1,,4.8,347,300-999,Established_Specialist_Clinic
+CLINIC_23,Dental,Ranchi,Jharkhand,Tier_2,1.0,Personal,0,,4.9,446,300-999,Established_Specialist_Clinic
+CLINIC_24,Dental,Jaipur,Rajasthan,Tier_2,1.0,Personal,1,,5.0,716,300-999,Established_Specialist_Clinic
+CLINIC_25,Dental,Jaipur,Rajasthan,Tier_2,1.0,Personal,1,,4.9,306,300-999,Established_Specialist_Clinic
+CLINIC_26,Dental,Lucknow,Uttar Pradesh,Tier_2,1.0,Personal,1,,5.0,636,300-999,Established_Specialist_Clinic
+CLINIC_27,Dental,Lucknow,Uttar Pradesh,Tier_2,1.0,Personal,1,,4.9,534,300-999,Established_Specialist_Clinic
+CLINIC_28,Dental,Indore,Madhya Pradesh,Tier_2,1.0,Personal,1,,4.9,1300,1000+,Established_Specialist_Clinic
+CLINIC_29,Dental,Indore,Madhya Pradesh,Tier_2,1.0,Personal,0,,4.9,284,<300,Small_Local_Boutique
+CLINIC_30,Dental,Nagpur,Maharashtra,Tier_2,1.0,WA_Business_App,0,,4.9,773,300-999,Established_Specialist_Clinic
+CLINIC_31,Dental,Nagpur,Maharashtra,Tier_2,1.0,Personal,1,,4.9,335,300-999,Established_Specialist_Clinic
+CLINIC_32,Dental,Coimbatore,Tamil Nadu,Tier_2,1.0,WA_Business_App,0,,4.9,863,300-999,Established_Specialist_Clinic
+CLINIC_33,Dental,Kochi,Kerala,Tier_2,1.0,Personal,1,,4.9,3500,1000+,Established_Specialist_Clinic
+CLINIC_34,Dental,Kolkata,West Bengal,Tier_1_Metro,9.0,WA_Business_App,1,,5.0,851,300-999,Enterprise_Chain_Hospital
+CLINIC_35,Dental,Kolkata,West Bengal,Tier_1_Metro,1.0,WA_Business_App,1,,5.0,671,300-999,Established_Specialist_Clinic
+CLINIC_36,Dental,Kolkata,West Bengal,Tier_1_Metro,1.0,Personal,1,,5.0,194,<300,Small_Local_Boutique
+CLINIC_37,Dental,Mumbai,Maharashtra,Tier_1_Metro,2.0,WA_Business_App,1,,4.9,1300,1000+,Multi_Branch_Flagship
+CLINIC_38,Dental,Mumbai,Maharashtra,Tier_1_Metro,1.0,Meta_Cloud_API,1,,4.9,612,300-999,Established_Specialist_Clinic
+CLINIC_39,Dental,Bengaluru,Karnataka,Tier_1_Metro,1.0,WA_Business_App,1,,4.9,504,300-999,Established_Specialist_Clinic
+CLINIC_40,Dental,Bengaluru,Karnataka,Tier_1_Metro,1.0,Personal,1,,4.8,662,300-999,Established_Specialist_Clinic
+CLINIC_41,Dental,Hyderabad,Telangana,Tier_1_Metro,1.0,WA_Business_App,1,,5.0,1100,1000+,Established_Specialist_Clinic
+CLINIC_42,Dental,Pune,Maharashtra,Tier_1_Metro,1.0,Meta_Cloud_API,1,,4.9,932,300-999,Established_Specialist_Clinic
+CLINIC_43,Dental,Chennai,Tamil Nadu,Tier_1_Metro,1.0,Personal,0,,4.9,461,300-999,Established_Specialist_Clinic
+CLINIC_44,Dental,Mumbai,Maharashtra,Tier_1_Metro,,Personal,0,,4.9,1900,1000+,Enterprise_Chain_Hospital
+CLINIC_45,Dental,Mumbai,Maharashtra,Tier_1_Metro,,Personal,0,,4.8,2200,1000+,Enterprise_Chain_Hospital
+CLINIC_46,Dental,Mumbai,Maharashtra,Tier_1_Metro,,Personal,1,,4.7,699,300-999,Enterprise_Chain_Hospital
+CLINIC_47,Dental,New Delhi,Delhi,Tier_1_Metro,,WA_Business_App,0,,4.9,1100,1000+,Multi_Branch_Flagship
+CLINIC_48,Dental,New Delhi,Delhi,Tier_1_Metro,,Personal,1,,4.7,937,300-999,Established_Specialist_Clinic
+CLINIC_49,Dental,New Delhi,Delhi,Tier_1_Metro,,Personal,1,,4.9,398,300-999,Established_Specialist_Clinic
+CLINIC_50,Dental,Bengaluru,Karnataka,Tier_1_Metro,,WA_Business_App,1,,4.9,511,300-999,Enterprise_Chain_Hospital
+CLINIC_51,Dental,Bengaluru,Karnataka,Tier_1_Metro,,WA_Business_App,1,,4.7,3200,1000+,Established_Specialist_Clinic
+CLINIC_52,Dental,Hyderabad,Telangana,Tier_1_Metro,,Personal,1,,4.9,3500,1000+,Enterprise_Chain_Hospital
+CLINIC_53,Dental,Chennai,Tamil Nadu,Tier_1_Metro,,Personal,1,,4.7,308,300-999,Enterprise_Chain_Hospital
+CLINIC_54,Dental,Bengaluru,Karnataka,Tier_1_Metro,3.0,Not_On_WA,1,,4.8,815,300-999,Multi_Branch_Flagship
+CLINIC_55,Dental,Gurugram,Haryana,Tier_1_Metro,2.0,Meta_Cloud_API,0,,4.7,36,<300,Multi_Branch_Flagship
+CLINIC_56,Dental,Pune,Maharashtra,Tier_1_Metro,4.0,WA_Business_App,0,,4.8,1107,1000+,Multi_Branch_Flagship
+CLINIC_57,Dental,New Delhi,Delhi,Tier_1_Metro,1.0,Personal,0,2.0,4.8,511,300-999,Established_Specialist_Clinic
+CLINIC_58,Dental,Hyderabad,Telangana,Tier_1_Metro,1.0,Personal,0,,4.9,721,300-999,Established_Specialist_Clinic
+CLINIC_59,Dental,Mumbai,Maharashtra,Tier_1_Metro,1.0,WA_Business_App,0,,4.7,99,<300,Small_Local_Boutique
+CLINIC_60,Dental,Chennai,Tamil Nadu,Tier_1_Metro,1.0,WA_Business_App,0,,4.8,957,300-999,Enterprise_Chain_Hospital
+CLINIC_61,Dental,Hyderabad,Telangana,Tier_1_Metro,13.0,Meta_Cloud_API,1,,4.8,4847,1000+,Enterprise_Chain_Hospital
+CLINIC_62,Dental,New Delhi,Delhi,Tier_1_Metro,2.0,Meta_Cloud_API,0,,4.6,1200,1000+,Enterprise_Chain_Hospital
+CLINIC_10,Hospital_IVF,Berhampore,West Bengal,Tier_3,1.0,Unknown,1,,4.4,1900,1000+,Enterprise_Chain_Hospital
