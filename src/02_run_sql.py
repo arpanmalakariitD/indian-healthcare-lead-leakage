@@ -1,22 +1,51 @@
-import sqlite3
 from pathlib import Path
+import sqlite3
 import pandas as pd
+
 
 DB_PATH = Path("data/clean/audit.db")
 SQL_PATH = Path("sql/01_business_queries.sql")
 
-sql_text = SQL_PATH.read_text(encoding="utf-8")
 
-# Split the file on semicolons so each query runs and prints cleanly
-queries = [q.strip() for q in sql_text.split(";") if q.strip()]
+def load_queries(sql_path: Path) -> list[tuple[str, str]]:
+    text = sql_path.read_text(encoding="utf-8")
+    parsed = []
 
-with sqlite3.connect(DB_PATH) as conn:
-    for idx, query in enumerate(queries, start=1):
-        # Skip pure comment blocks
-        code_lines = [line for line in query.splitlines() if not line.strip().startswith("--")]
-        if not "".join(code_lines).strip():
+    for idx, raw_block in enumerate(text.split(";"), start=1):
+        block = raw_block.strip()
+        if not block:
             continue
-        title_line = next((l.strip() for l in query.splitlines() if l.strip().startswith("-- Q")), f"-- Query {idx}")
-        print(f"\n{'='*70}\n{title_line}\n{'='*70}")
-        result = pd.read_sql_query(query, conn)
-        print(result.to_string(index=False))
+
+        lines = block.splitlines()
+        if lines[0].lstrip().startswith("--"):
+            title = lines[0].lstrip("- ").strip()
+            query = "\n".join(
+                line for line in lines if not line.lstrip().startswith("--")
+            ).strip()
+        else:
+            title = f"Query {idx}"
+            query = block
+
+        if query:
+            parsed.append((title, query))
+
+    return parsed
+
+
+def main() -> None:
+    if not DB_PATH.exists():
+        raise FileNotFoundError(f"Database not found: {DB_PATH}. Run 01_clean_and_load.py first.")
+    if not SQL_PATH.exists():
+        raise FileNotFoundError(f"SQL file not found: {SQL_PATH}")
+
+    queries = load_queries(SQL_PATH)
+
+    with sqlite3.connect(DB_PATH) as conn:
+        for title, query in queries:
+            df = pd.read_sql_query(query, conn)
+            print(f"\n[{title}]")
+            print(df.to_string(index=False))
+
+
+if __name__ == "__main__":
+    main()
